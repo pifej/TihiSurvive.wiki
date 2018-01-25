@@ -1,1 +1,1 @@
-The Time class description goes here.
+Every sec Tihi loses 1 HP. If Tihi steps into water he loses 1 HP every 2 secs. If Tihi steps on water you have to refresh the timer.
