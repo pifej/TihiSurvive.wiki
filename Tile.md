@@ -1,1 +1,16 @@
-Tile class description goes here
+### Sub-classes:
+     * Food
+     * Obstacle
+     * Water
+     * Regular
+     * Rest
+     * Paradise
+
+### Utility class:
+     * TileCash
+
+### Extends:
+     * Karma
+
+### Implements:
+     * Cloneable
